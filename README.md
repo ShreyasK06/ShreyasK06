@@ -1,39 +1,32 @@
-# Hey, I'm Shreyas 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Shreyas Kakkar: AI Engineering student and ML builder" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://shreyask06.github.io/MyWebsite/"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=safari&logoColor=38bdf8" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/shreyaskakkar/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn"></a>
+  <a href="mailto:shreyaskakkar@gmail.com"><img src="https://img.shields.io/badge/Email-0b1020?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email"></a>
+</p>
 
 I'm an AI Engineering student at Penn State (class of 2028). I like building machine learning systems end to end, from the model to the interface people actually use.
 
-[**Portfolio**](https://shreyask06.github.io/MyWebsite/) · [**LinkedIn**](https://www.linkedin.com/in/shreyaskakkar/) · [**Email**](mailto:shreyaskakkar@gmail.com)
+**Right now:** undergraduate research classifying CNC milling parameters from acoustic-emission signals, using continuous wavelet transform scalograms and CNNs.
 
-## What I'm working on
+## Things I built
 
-- **Research:** undergraduate ML research on classifying CNC milling parameters from acoustic-emission signals, using continuous wavelet transform scalograms and CNNs.
-- **Projects:** forecasting, computer vision, and small tools that run live in the browser. Almost every project below has a demo you can open.
+Click a card to open the live demo. Each project's code is linked underneath.
 
-## Projects
-
-| Project | What it is | Links |
-| --- | --- | --- |
-| **MathBoard** | A whiteboard that recognises handwritten math and solves it step by step | [Code](https://github.com/ShreyasK06/mathboard) · [Demo](https://shreyask06.github.io/mathboard/) |
-| **Sentiment Stock Analysis** | A stock dashboard: pick stocks to see news sentiment, the model's next-session call and the price trend | [Code](https://github.com/ShreyasK06/SentimentStockPredictorModel) · [Demo](https://shreyask06.github.io/SentimentStockPredictorModel/) |
-| **Earnings Whisper** | Grounded trading signals from earnings filings | [Code](https://github.com/ShreyasK06/EarningsWhisper) · [Demo](https://shreyask06.github.io/EarningsWhisper/) |
-| **Chess Puzzles** | A browser chess app with a custom engine | [Code](https://github.com/ShreyasK06/chessPuzzlesJS) · [Demo](https://shreyask06.github.io/chessPuzzlesJS/) |
-| **Fridge Chef** | Turn a photo of your fridge into dinner | [Code](https://github.com/ShreyasK06/FridgeChef) · [Demo](https://shreyask06.github.io/FridgeChef/) |
-| **Camera Whiteboard** | Draw in the air with your finger | [Code](https://github.com/ShreyasK06/cameraWhiteboardPy) · [Demo](https://shreyask06-camerawhiteboard.streamlit.app/) |
-| **License Plate Recognition** | Find and read plates in photos | [Code](https://github.com/ShreyasK06/LincensePlateRecogPy) · [Demo](https://shreyask06-plate-detection.streamlit.app/) |
-| **Delphi** | A budgeting and financial-literacy app for college students | [Code](https://github.com/ShreyasK06/delphi) · [Demo](https://shreyask06.github.io/delphi/) |
-| **Personal Health Coach** | A Whoop-style dashboard on Apple Health data | [Code](https://github.com/ShreyasK06/personal-health-coach) · [Demo](https://shreyask06.github.io/personal-health-coach/?demo=1) |
-| **Stock Tips** | A real-time market dashboard with AI analysis | [Code](https://github.com/ShreyasK06/stockTip) · [Demo](https://shreyask06.github.io/stockTip/) |
-| **Checker AI** | A minimax checkers opponent | [Code](https://github.com/ShreyasK06/checkerAiPy) · [Demo](https://shreyask06.github.io/checkerAiPy/) |
-| **LLM Attribution** | Which model wrote this text? | [Code](https://github.com/ShreyasK06/CMPSC448Project1) |
+<table>
+<tr><td align="center" width="50%"><a href="https://shreyask06.github.io/mathboard/"><img src="assets/card-0.svg" alt="MathBoard" width="100%"></a><br><a href="https://github.com/ShreyasK06/mathboard">Code</a> · <a href="https://shreyask06.github.io/mathboard/">Live demo</a></td><td align="center" width="50%"><a href="https://shreyask06.github.io/SentimentStockPredictorModel/"><img src="assets/card-1.svg" alt="Sentiment Stock Analysis" width="100%"></a><br><a href="https://github.com/ShreyasK06/SentimentStockPredictorModel">Code</a> · <a href="https://shreyask06.github.io/SentimentStockPredictorModel/">Live demo</a></td></tr>
+<tr><td align="center" width="50%"><a href="https://shreyask06.github.io/EarningsWhisper/"><img src="assets/card-2.svg" alt="Earnings Whisper" width="100%"></a><br><a href="https://github.com/ShreyasK06/EarningsWhisper">Code</a> · <a href="https://shreyask06.github.io/EarningsWhisper/">Live demo</a></td><td align="center" width="50%"><a href="https://shreyask06.github.io/chessPuzzlesJS/"><img src="assets/card-3.svg" alt="Chess Puzzles" width="100%"></a><br><a href="https://github.com/ShreyasK06/chessPuzzlesJS">Code</a> · <a href="https://shreyask06.github.io/chessPuzzlesJS/">Live demo</a></td></tr>
+<tr><td align="center" width="50%"><a href="https://shreyask06.github.io/FridgeChef/"><img src="assets/card-4.svg" alt="Fridge Chef" width="100%"></a><br><a href="https://github.com/ShreyasK06/FridgeChef">Code</a> · <a href="https://shreyask06.github.io/FridgeChef/">Live demo</a></td><td align="center" width="50%"><a href="https://shreyask06-camerawhiteboard.streamlit.app/"><img src="assets/card-5.svg" alt="Camera Whiteboard" width="100%"></a><br><a href="https://github.com/ShreyasK06/cameraWhiteboardPy">Code</a> · <a href="https://shreyask06-camerawhiteboard.streamlit.app/">Live demo</a></td></tr>
+<tr><td align="center" width="50%"><a href="https://shreyask06-plate-detection.streamlit.app/"><img src="assets/card-6.svg" alt="License Plate Recognition" width="100%"></a><br><a href="https://github.com/ShreyasK06/LincensePlateRecogPy">Code</a> · <a href="https://shreyask06-plate-detection.streamlit.app/">Live demo</a></td><td align="center" width="50%"><a href="https://shreyask06.github.io/delphi/"><img src="assets/card-7.svg" alt="Delphi" width="100%"></a><br><a href="https://github.com/ShreyasK06/delphi">Code</a> · <a href="https://shreyask06.github.io/delphi/">Live demo</a></td></tr>
+<tr><td align="center" width="50%"><a href="https://shreyask06.github.io/personal-health-coach/?demo=1"><img src="assets/card-8.svg" alt="Personal Health Coach" width="100%"></a><br><a href="https://github.com/ShreyasK06/personal-health-coach">Code</a> · <a href="https://shreyask06.github.io/personal-health-coach/?demo=1">Live demo</a></td><td align="center" width="50%"><a href="https://shreyask06.github.io/stockTip/"><img src="assets/card-9.svg" alt="Stock Tips" width="100%"></a><br><a href="https://github.com/ShreyasK06/stockTip">Code</a> · <a href="https://shreyask06.github.io/stockTip/">Live demo</a></td></tr>
+<tr><td align="center" width="50%"><a href="https://shreyask06.github.io/checkerAiPy/"><img src="assets/card-10.svg" alt="Checker AI" width="100%"></a><br><a href="https://github.com/ShreyasK06/checkerAiPy">Code</a> · <a href="https://shreyask06.github.io/checkerAiPy/">Live demo</a></td><td align="center" width="50%"><a href="https://github.com/ShreyasK06/CMPSC448Project1"><img src="assets/card-11.svg" alt="LLM Attribution" width="100%"></a><br><a href="https://github.com/ShreyasK06/CMPSC448Project1">Code</a></td></tr>
+</table>
 
 ## Tools I use
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+<p align="center">
+  <img src="assets/skills.svg" alt="Tools I use" width="100%">
+</p>
